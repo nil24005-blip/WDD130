@@ -1,0 +1,202 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn more about Manuel Nilsen, his interests, and his experience as a BYU-Idaho student.">
+    <title>About Me | Manuel Nilsen</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Averia+Gruesa+Libre&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #F4F1E8;
+            color: #252525;
+            line-height: 1.7;
+        }
+
+        header {
+            background-color: #24352A;
+            color: #F4F1E8;
+            text-align: center;
+            padding: 25px;
+        }
+
+        header h1 {
+            font-family: 'Averia Gruesa Libre', cursive;
+            font-size: 42px;
+            margin: 5px;
+        }
+
+        nav {
+            background-color: #3E5C45;
+            display: flex;
+            justify-content: center;
+            gap: 35px;
+            padding: 18px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+
+        h2 {
+            font-family: 'Averia Gruesa Libre', cursive;
+            color: #385342;
+        }
+
+        .about-section {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-bottom: 25px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+        }
+
+        .interests {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .interest-card {
+            background-color: #F4F1E8;
+            padding: 20px;
+            border-radius: 8px;
+        }
+
+        footer {
+            background-color: #24352A;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+
+        @media (max-width: 600px) {
+            nav {
+                flex-wrap: wrap;
+                gap: 15px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>About Me</h1>
+        <p>Getting to Know Manuel Nilsen</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="wwr/">WWR</a>
+        <a href="ice.html">ICE</a>
+        <a href="aboutme.html">About Me</a>
+        <a href="client_report.html">Client Report</a>
+    </nav>
+
+    <main>
+
+        <section class="about-section">
+            <h2>Who I Am</h2>
+
+            <p>
+                My name is Manuel Nilsen, and I am a student at BYU-Idaho.
+                I enjoy learning new things, challenging myself, and
+                finding opportunities to improve my skills. I am currently
+                learning web development and working on improving my
+                abilities with HTML and CSS.
+            </p>
+
+            <p>
+                Outside of school, I enjoy spending time outdoors and
+                being active. Some of my favorite activities include
+                skiing, snowboarding, fly fishing, and hiking.
+                I enjoy exploring new places and spending time in the mountains.
+            </p>
+        </section>
+
+        <section class="about-section">
+            <h2>My Interests</h2>
+
+            <div class="interests">
+
+                <div class="interest-card">
+                    <h3>Skiing and Snowboarding</h3>
+                    <p>
+                        I enjoy spending time in the mountains during
+                        the winter. Skiing and snowboarding are two
+                        of my favorite ways to get outside.
+                    </p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Fly Fishing</h3>
+                    <p>
+                        Fly fishing is something I really enjoy because
+                        it gives me a chance to relax, spend time outside,
+                        and explore rivers and streams.
+                    </p>
+                </div>
+
+                <div class="interest-card">
+                    <h3>Hiking and Exploring</h3>
+                    <p>
+                        I enjoy hiking, exploring new places, and
+                        experiencing the outdoors. Idaho has a lot
+                        of great places to explore.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <section class="about-section">
+            <h2>My Experience with Web Development</h2>
+
+            <p>
+                Through WDD 130, I have learned how to build websites
+                using HTML and CSS. I have worked on different projects,
+                including creating webpages, organizing website content,
+                styling pages, and publishing websites using GitHub Pages.
+            </p>
+
+            <p>
+                One of my favorite projects has been creating Idaho
+                Outdoor Adventures. It gave me the opportunity to
+                combine something I enjoy with the skills I have been
+                learning in class. I look forward to continuing to
+                improve my web development skills and learning more
+                about technology.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Manuel Nilsen | WDD 130 Portfolio</p>
+    </footer>
+
+</body>
+</html>
